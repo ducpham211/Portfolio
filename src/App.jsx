@@ -10,24 +10,24 @@ import avatarImage from './assets/picture/Avatar.jpg';
 
 const PROJECTS = [
   {
-    title: "Automated Regression Testing (Web & Mobile)",
-    description: "Regression suite for a Japanese recruitment platform covering the public website, the candidate portal, its admin screens and the iOS/Android apps, with 200+ test cases synced with the client's test-case sheet. Playwright runs safely on production behind a network guard that blocks data-changing calls; Appium drives the mobile apps, with on-device OCR (Apple Vision) for WebView text. One command runs the suite, publishes the HTML report via GitHub Actions and posts the result to Slack.",
-    tech: ["Python", "pytest", "Playwright", "TypeScript", "Appium", "GitHub Actions"],
+    title: "Screen Shot Automation",
+    description: "Internal tool at ZIGExN VeNtura. A macOS menu-bar app, built as sole developer and used daily by 6 QA and dev members, that captures or records the screen, annotates it, uploads to Google Drive and writes the links into the test-case sheet in one keystroke. Cut evidence time per test case by an estimated 75% (about 60 s to 15 s for a typical case). OAuth 2.0 with PKCE, Drive and Sheets APIs over REST, ScreenCaptureKit recording, and 4,400+ automated checks.",
+    tech: ["Swift", "AppKit", "ScreenCaptureKit", "Google Drive & Sheets API", "OAuth 2.0"],
     isPrimary: true
   },
   {
-    title: "Screen Shot Automation",
-    description: "macOS menu-bar app, built as sole developer and used daily by 6 QA and dev members: capture or record the screen, annotate, upload to Google Drive and write the links into the test-case sheet in one keystroke. Cut evidence time per test case by 75% (60 s to 15 s). OAuth 2.0 with PKCE, Drive resumable uploads, Sheets smart chips, ScreenCaptureKit recording, full-page Chrome capture, and 4,400+ automated checks.",
-    tech: ["Swift", "AppKit", "ScreenCaptureKit", "Google Drive & Sheets API", "OAuth 2.0"],
+    title: "Automated Regression Testing (Web & Mobile)",
+    description: "Internal tool at ZIGExN VeNtura. A regression suite of 200+ test cases covering the client's public website, candidate portal, admin screens and iOS/Android apps. Playwright runs on staging and production behind a network guard that blocks data-changing calls; Appium drives the mobile apps with on-device OCR (Apple Vision) for WebView text. One command runs the suite, publishes the HTML report through GitHub Actions and posts the result to Slack.",
+    tech: ["Python", "pytest", "Playwright", "TypeScript", "Appium", "GitHub Actions"],
     isPrimary: true
   }
 ];
 
 const SKILLS = [
   { category: "Languages", items: ["Java", "Python", "TypeScript", "PHP", "Swift"] },
-  { category: "Cloud & Data", items: ["Google Cloud (Cloud Run, BigQuery, Pub/Sub)", "AWS (basic)", "Salesforce", "HubSpot", "MySQL"] },
-  { category: "Frameworks", items: ["Spring Boot", "Angular", "WordPress", "Bootstrap", "pytest"] },
-  { category: "DevOps & Testing", items: ["GitHub Actions", "Docker / Dev Container", "Gitleaks", "Playwright", "Appium"] }
+  { category: "Databases & Cloud", items: ["PostgreSQL", "MySQL", "BigQuery", "Google Cloud (Cloud Run, Pub/Sub)", "AWS (basic)"] },
+  { category: "Frameworks", items: ["Spring Boot", "Spring Data JPA / Security", "Angular", "WordPress", "pytest"] },
+  { category: "DevOps & Testing", items: ["Git", "GitHub Actions (CI/CD)", "Docker / Dev Container", "Playwright", "Appium"] }
 ];
 
 // --- COMPONENTS ---
@@ -361,6 +361,7 @@ export default function App() {
                     <li>Rolled out Gitleaks pre-commit hooks and CI checks to 11 repositories, moved hard-coded secrets into environment config, and hardened the systems against attacks and personal-data leaks.</li>
                     <li>Drove the frontend part of an end-of-life upgrade to Angular 22 and Bootstrap 5, keeping the screens visually identical to the old version.</li>
                     <li>Built landing pages and forms with HubSpot, GA4/GTM tracking with Enhanced Conversions, and unified the production and staging source of the website, removing 216 dead files.</li>
+                    <li>Worked in an Agile team with daily stand-ups: reviewed teammates' pull requests, added tests that reproduce a bug before fixing it, and used AI coding agents (Claude Code) under a plan-and-review workflow.</li>
                   </ul>
                 </div>
 
@@ -395,7 +396,7 @@ export default function App() {
                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-light-bg dark:border-dark-bg" />
                   <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Qualifications</h3>
                   <ul className="list-disc pl-5 text-neutral-600 dark:text-neutral-400 leading-relaxed space-y-2">
-                    <li>IELTS: 6.0</li>
+                    <li>English: Intermediate (IELTS 6.0)</li>
                     <li>The Complete Full-Stack Web Development Bootcamp on Udemy</li>
                   </ul>
                 </div>
