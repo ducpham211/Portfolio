@@ -20,38 +20,6 @@ const PROJECTS = [
     description: "macOS menu-bar app, built as sole developer and used daily by 6 QA and dev members: capture or record the screen, annotate, upload to Google Drive and write the links into the test-case sheet in one keystroke. Cut evidence time per test case by 75% (60 s to 15 s). OAuth 2.0 with PKCE, Drive resumable uploads, Sheets smart chips, ScreenCaptureKit recording, full-page Chrome capture, and 4,400+ automated checks.",
     tech: ["Swift", "AppKit", "ScreenCaptureKit", "Google Drive & Sheets API", "OAuth 2.0"],
     isPrimary: true
-  },
-  {
-    title: "Pitch Management System",
-    description: "A comprehensive backend system for sports field booking. Implemented stateless JWT auth, real-time WebSocket notifications, and asynchronous payment processing via Stripe.",
-    tech: ["Java", "Spring Boot", "PostgreSQL", "Redis", "Stripe API"],
-    link: "https://github.com/ducpham211/pitch-management-system",
-    isPrimary: true
-  },
-  {
-    title: "Auto Audit Logging",
-    description: "Production-ready Spring Boot starter library for automated audit logging with Data Masking for sensitive fields and large object filtering.",
-    tech: ["Java", "Spring Boot", "AOP", "JUnit 5"],
-    link: "https://github.com/ducpham211/auto-audit-logging",
-    isPrimary: true
-  },
-  {
-    title: "SportGear E-commerce",
-    description: "Full-stack e-commerce application with cart management, payment integration, and admin dashboard.",
-    tech: ["React", "Node.js", "Express", "Supabase", "Momo Pay"],
-    link: "https://github.com/ducpham211/SportGear-E-commerce-Platform"
-  },
-  {
-    title: "Football Master Manager",
-    description: "A comprehensive management system tailored for football teams, focusing on performance tracking and scheduling.",
-    tech: ["TypeScript", "React", "Node.js"],
-    link: "https://github.com/ducpham211/football-master-manager"
-  },
-  {
-    title: "Booking Hotel Platform",
-    description: "A responsive platform for browsing and booking hotels seamlessly with interactive UI components.",
-    tech: ["JavaScript", "React", "Tailwind CSS"],
-    link: "https://github.com/ducpham211/booking-hotel-platform"
   }
 ];
 
@@ -315,7 +283,7 @@ export default function App() {
             transition={{ duration: 0.5, delay: 0.4 }}
             className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl mb-10 leading-relaxed"
           >
-            I'm Pham Viet Duc, a Software Engineer working with <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">Java, Spring Boot, Python and Google Cloud</span>, from web systems and data pipelines to test automation. Let's build something exceptional.
+            I'm Pham Viet Duc, a Software Engineer working with <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">Java, Spring Boot, PHP, Python and Google Cloud</span>, from web systems and data pipelines to test automation. Let's build something exceptional.
           </motion.p>
 
           <motion.div 
