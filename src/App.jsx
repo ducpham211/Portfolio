@@ -24,7 +24,7 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { category: "Languages", items: ["Java", "Python", "TypeScript", "PHP", "Swift", "SQL"] },
+  { category: "Languages", items: ["Java", "Python", "TypeScript", "PHP", "Swift"] },
   { category: "Cloud & Data", items: ["Google Cloud (Cloud Run, BigQuery, Pub/Sub)", "AWS (basic)", "Salesforce", "HubSpot", "MySQL"] },
   { category: "Frameworks", items: ["Spring Boot", "Angular", "WordPress", "Bootstrap", "pytest"] },
   { category: "DevOps & Testing", items: ["GitHub Actions", "Docker / Dev Container", "Gitleaks", "Playwright", "Appium"] }
