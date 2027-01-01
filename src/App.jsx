@@ -24,9 +24,9 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { category: "Backend", items: ["Java", "Spring Boot", "Python", "Node.js", "PHP / WordPress"] },
-  { category: "Cloud & Data", items: ["Google Cloud (Cloud Run, Pub/Sub)", "BigQuery", "PostgreSQL / MySQL", "Salesforce", "HubSpot"] },
-  { category: "Frontend", items: ["TypeScript", "Angular", "React", "Tailwind CSS", "Swift (macOS)"] },
+  { category: "Languages", items: ["Java", "Python", "TypeScript", "PHP", "Swift", "SQL"] },
+  { category: "Cloud & Data", items: ["Google Cloud (Cloud Run, BigQuery, Pub/Sub)", "AWS (basic)", "Salesforce", "HubSpot", "MySQL"] },
+  { category: "Frameworks", items: ["Spring Boot", "Angular", "WordPress", "Bootstrap", "pytest"] },
   { category: "DevOps & Testing", items: ["GitHub Actions", "Docker / Dev Container", "Gitleaks", "Playwright", "Appium"] }
 ];
 
@@ -265,7 +265,7 @@ export default function App() {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700 text-sm font-medium mb-6 text-neutral-600 dark:text-neutral-300 backdrop-blur-md"
           >
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-            Available for Backend Developer role
+            Software Engineer at ZIGExN VeNtura
           </motion.div>
 
           <motion.h1 
@@ -274,7 +274,7 @@ export default function App() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-neutral-900 dark:text-white leading-[1.1]"
           >
-            Building robust <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">backend systems</span><br className="hidden md:block"/> one line at a time.
+            Building reliable <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">software</span><br className="hidden md:block"/> one line at a time.
           </motion.h1>
 
           <motion.p 
@@ -299,8 +299,8 @@ export default function App() {
               View My Work
             </a>
             <a 
-              href="/pdf/PhamVietDuc-Backend-Developer.pdf"
-              download="PhamVietDuc-Backend-Developer.pdf"
+              href="/pdf/PhamVietDuc-Software-Engineer.pdf"
+              download="PhamVietDuc-Software-Engineer.pdf"
               className="w-full sm:w-auto px-8 py-3.5 bg-transparent text-neutral-900 dark:text-white border border-neutral-200 dark:border-neutral-700 rounded-lg font-medium hover:bg-neutral-50 dark:hover:bg-neutral-800 transition-all flex items-center justify-center gap-2 group active:scale-95"
             >
               <Download size={18} className="group-hover:-translate-y-1 transition-transform" />
@@ -320,13 +320,13 @@ export default function App() {
             >
               <h2 className="text-3xl font-bold mb-6 text-neutral-900 dark:text-white">About Me</h2>
               <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6 text-lg">
-                I am an Information Technology student at UIT - VNU.HCM with a profound interest in 
-                server-side architecture and data management. I currently work as a Software Engineer at ZIGExN VeNtura, building web systems, data 
-                pipelines and test automation for a Japanese recruitment client.
+                I am a Software Engineer at ZIGExN VeNtura and an Information Technology student at UIT - VNU-HCM, 
+                with hands-on experience in web development, data pipelines and cloud infrastructure across 
+                the banking and recruitment domains.
               </p>
               <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed text-lg">
-                I thrive in solving complex problems, optimizing database queries, and architecting systems 
-                that can scale seamlessly under load.
+                I am comfortable taking a feature from requirements to release, working with international 
+                stakeholders, and building tools that help the team work faster.
               </p>
 
               <div className="mt-10 flex gap-4">
@@ -360,6 +360,7 @@ export default function App() {
                     <li>Built the core of a data pipeline on Google Cloud (Cloud Run Jobs, BigQuery, Pub/Sub) that turns Salesforce job data into CSV/XLSX feeds for external job boards.</li>
                     <li>Rolled out Gitleaks pre-commit hooks and CI checks to 11 repositories, moved hard-coded secrets into environment config, and hardened the systems against attacks and personal-data leaks.</li>
                     <li>Drove the frontend part of an end-of-life upgrade to Angular 22 and Bootstrap 5, keeping the screens visually identical to the old version.</li>
+                    <li>Built landing pages and forms with HubSpot, GA4/GTM tracking with Enhanced Conversions, and unified the production and staging source of the website, removing 216 dead files.</li>
                   </ul>
                 </div>
 
@@ -367,10 +368,10 @@ export default function App() {
                 <div className="relative">
                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-light-bg dark:border-dark-bg" />
                   <span className="text-sm font-semibold text-brand-500 tracking-wider uppercase mb-1 block">11/2025 - 05/2026</span>
-                  <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Backend Developer Intern</h3>
-                  <h4 className="text-lg font-semibold text-brand-600 dark:text-brand-400 mb-3">HD Bank</h4>
+                  <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Software Engineer Intern</h3>
+                  <h4 className="text-lg font-semibold text-brand-600 dark:text-brand-400 mb-3">HDBank</h4>
                   <ul className="list-disc pl-5 text-neutral-600 dark:text-neutral-400 leading-relaxed space-y-2">
-                    <li>Completed an intensive backend engineering program covering Spring Boot, Spring Data JPA, Spring Security, RESTful API design, and JWT-based authentication.</li>
+                    <li>Completed an intensive Java and Spring Boot training program covering Spring Boot, Spring Data JPA, Spring Security, RESTful API design, and JWT-based authentication.</li>
                     <li>Applied Clean Code principles and SOLID design in a structured development workflow, including requirements analysis, database design, and API documentation with Swagger.</li>
                     <li>Independently developed a full-scale capstone transaction system, implementing layered architecture (Controller–Service–Repository), global exception handling, role-based access control, and pagination.</li>
                     <li>Learned core banking business rules and cash-flow processes, and applied ACID transactions to keep financial data consistent.</li>
@@ -381,8 +382,8 @@ export default function App() {
                 <div className="relative">
                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-light-bg dark:border-dark-bg" />
                   <span className="text-sm font-semibold text-brand-500 tracking-wider uppercase mb-1 block">2023 - Present</span>
-                  <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Bachelor of Information Technology</h3>
-                  <h4 className="text-lg font-semibold text-brand-600 dark:text-brand-400 mb-3">University of Information Technology (UIT)</h4>
+                  <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Bachelor’s Degree in Information Technology</h3>
+                  <h4 className="text-lg font-semibold text-brand-600 dark:text-brand-400 mb-3">University of Information Technology, VNU-HCM (UIT)</h4>
                    <ul className="list-disc pl-5 text-neutral-600 dark:text-neutral-400 leading-relaxed space-y-2">
                     <li>GPA: 8.4/10</li>
                     <li>Academic focus on Software Engineering, Data Structures, Algorithms, and System Architecture.</li>
@@ -417,7 +418,7 @@ export default function App() {
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
               <h2 className="text-4xl font-bold mb-4 text-neutral-900 dark:text-white tracking-tight">Technical Arsenal</h2>
-              <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">Modern tools and technologies I use to architect robust, scalable applications.</p>
+              <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">Tools and technologies I use to build reliable software.</p>
             </motion.div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -476,8 +477,7 @@ export default function App() {
             <div>
               <h2 className="text-4xl font-bold mb-4 text-neutral-900 dark:text-white tracking-tight">Featured Projects</h2>
               <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl">
-                A selection of my recent backend and full-stack work. 
-                Focusing on clean code, scalability, and robust architecture.
+                Tools I built at work to speed up testing and QA for a Japanese recruitment platform.
               </p>
             </div>
             <a 
@@ -544,7 +544,7 @@ export default function App() {
             
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 relative z-10">Let's build together.</h2>
             <p className="text-lg text-neutral-400 mb-10 max-w-xl mx-auto relative z-10">
-              I'm actively looking for a Backend Fresher or Junior position. 
+              I'm always open to new opportunities as a Software Engineer. 
               Whether you have a question or just want to say hi, my inbox is always open!
             </p>
             
