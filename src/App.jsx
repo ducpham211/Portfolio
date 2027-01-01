@@ -10,6 +10,18 @@ import avatarImage from './assets/picture/Avatar.jpg';
 
 const PROJECTS = [
   {
+    title: "Automated Regression Testing (Web & Mobile)",
+    description: "Regression suite for a Japanese recruitment platform covering the public website, the candidate portal, its admin screens and the iOS/Android apps, with 200+ test cases synced with the client's test-case sheet. Playwright runs safely on production behind a network guard that blocks data-changing calls; Appium drives the mobile apps, with on-device OCR (Apple Vision) for WebView text. One command runs the suite, publishes the HTML report via GitHub Actions and posts the result to Slack.",
+    tech: ["Python", "pytest", "Playwright", "TypeScript", "Appium", "GitHub Actions"],
+    isPrimary: true
+  },
+  {
+    title: "Screen Shot Automation",
+    description: "macOS menu-bar app, built as sole developer and used daily by 6 QA and dev members: capture or record the screen, annotate, upload to Google Drive and write the links into the test-case sheet in one keystroke. Cut evidence time per test case by 75% (60 s to 15 s). OAuth 2.0 with PKCE, Drive resumable uploads, Sheets smart chips, ScreenCaptureKit recording, full-page Chrome capture, and 4,400+ automated checks.",
+    tech: ["Swift", "AppKit", "ScreenCaptureKit", "Google Drive & Sheets API", "OAuth 2.0"],
+    isPrimary: true
+  },
+  {
     title: "Pitch Management System",
     description: "A comprehensive backend system for sports field booking. Implemented stateless JWT auth, real-time WebSocket notifications, and asynchronous payment processing via Stripe.",
     tech: ["Java", "Spring Boot", "PostgreSQL", "Redis", "Stripe API"],
@@ -44,10 +56,10 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { category: "Backend", items: ["Java", "Node.js", "Express.js"] },
-  { category: "Database & Tools", items: ["PostgreSQL", "Git", "Flyway"] },
-  { category: "Frontend", items: ["TypeScript", "React", "Tailwind CSS"] },
-  { category: "Concepts", items: ["RESTful APIs", "Security (JWT)", "WebSockets"] }
+  { category: "Backend", items: ["Java", "Spring Boot", "Python", "Node.js", "PHP / WordPress"] },
+  { category: "Cloud & Data", items: ["Google Cloud (Cloud Run, Pub/Sub)", "BigQuery", "PostgreSQL / MySQL", "Salesforce", "HubSpot"] },
+  { category: "Frontend", items: ["TypeScript", "Angular", "React", "Tailwind CSS", "Swift (macOS)"] },
+  { category: "DevOps & Testing", items: ["GitHub Actions", "Docker / Dev Container", "Gitleaks", "Playwright", "Appium"] }
 ];
 
 // --- COMPONENTS ---
@@ -303,7 +315,7 @@ export default function App() {
             transition={{ duration: 0.5, delay: 0.4 }}
             className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl mb-10 leading-relaxed"
           >
-            I'm Pham Viet Duc, a passionate Backend Developer specializing in <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">Java, Spring Boot, Node js</span> and scalable database architectures. Let's build something exceptional.
+            I'm Pham Viet Duc, a Software Engineer working with <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-brand-500 to-orange-400 bg-[length:200%_auto] animate-gradient">Java, Spring Boot, Python and Google Cloud</span>, from web systems and data pipelines to test automation. Let's build something exceptional.
           </motion.p>
 
           <motion.div 
@@ -341,8 +353,8 @@ export default function App() {
               <h2 className="text-3xl font-bold mb-6 text-neutral-900 dark:text-white">About Me</h2>
               <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6 text-lg">
                 I am an Information Technology student at UIT - VNU.HCM with a profound interest in 
-                server-side architecture and data management. My journey involves continuous slearning, 
-                exploring modern frameworks, and writing clean, maintainable code.
+                server-side architecture and data management. I currently work as a Software Engineer at ZIGExN VeNtura, building web systems, data 
+                pipelines and test automation for a Japanese recruitment client.
               </p>
               <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed text-lg">
                 I thrive in solving complex problems, optimizing database queries, and architecting systems 
@@ -369,6 +381,20 @@ export default function App() {
               <h2 className="text-3xl font-bold mb-8 text-neutral-900 dark:text-white">Experience & Education</h2>
               
               <div className="relative pl-6 border-l border-neutral-200 dark:border-neutral-800 flex flex-col gap-10">
+                {/* Exp 0 */}
+                <div className="relative">
+                  <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-light-bg dark:border-dark-bg" />
+                  <span className="text-sm font-semibold text-brand-500 tracking-wider uppercase mb-1 block">05/2026 - Present</span>
+                  <h3 className="text-xl font-bold text-neutral-900 dark:text-white">Software Engineer</h3>
+                  <h4 className="text-lg font-semibold text-brand-600 dark:text-brand-400 mb-3">ZIGExN VeNtura</h4>
+                  <ul className="list-disc pl-5 text-neutral-600 dark:text-neutral-400 leading-relaxed space-y-2">
+                    <li>Delivered 50+ tickets for a Japanese recruitment client across a WordPress website, a Spring Boot + Angular candidate portal and a Python data pipeline: 140 pull requests (116 merged) in 13 repositories, from requirement refinement to release and UAT.</li>
+                    <li>Built the core of a data pipeline on Google Cloud (Cloud Run Jobs, BigQuery, Pub/Sub) that turns Salesforce job data into CSV/XLSX feeds for external job boards.</li>
+                    <li>Rolled out Gitleaks pre-commit hooks and CI checks to 11 repositories, moved hard-coded secrets into environment config, and hardened the systems against attacks and personal-data leaks.</li>
+                    <li>Drove the frontend part of an end-of-life upgrade to Angular 22 and Bootstrap 5, keeping the screens visually identical to the old version.</li>
+                  </ul>
+                </div>
+
                 {/* Exp 1 */}
                 <div className="relative">
                   <div className="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-light-bg dark:border-dark-bg" />
@@ -379,6 +405,7 @@ export default function App() {
                     <li>Completed an intensive backend engineering program covering Spring Boot, Spring Data JPA, Spring Security, RESTful API design, and JWT-based authentication.</li>
                     <li>Applied Clean Code principles and SOLID design in a structured development workflow, including requirements analysis, database design, and API documentation with Swagger.</li>
                     <li>Independently developed a full-scale capstone transaction system, implementing layered architecture (Controller–Service–Repository), global exception handling, role-based access control, and pagination.</li>
+                    <li>Learned core banking business rules and cash-flow processes, and applied ACID transactions to keep financial data consistent.</li>
                   </ul>
                 </div>
 
@@ -514,9 +541,11 @@ export default function App() {
                     <h3 className={`font-bold text-neutral-900 dark:text-white group-hover:text-brand-500 transition-colors ${project.isPrimary ? 'text-2xl md:text-3xl' : 'text-xl'}`}>
                       {project.title}
                     </h3>
-                    <div className="w-10 h-10 rounded-full bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center text-neutral-500 group-hover:bg-brand-500 group-hover:text-white transition-all shrink-0">
-                      <ExternalLink size={18} />
-                    </div>
+                    {project.link && (
+                      <div className="w-10 h-10 rounded-full bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center text-neutral-500 group-hover:bg-brand-500 group-hover:text-white transition-all shrink-0">
+                        <ExternalLink size={18} />
+                      </div>
+                    )}
                   </div>
                   
                   <p className={`text-neutral-600 dark:text-neutral-400 mb-8 leading-relaxed ${project.isPrimary ? 'text-lg max-w-3xl' : ''}`}>
